@@ -670,6 +670,7 @@ host-keyword, pglstatp-toutiao, reject
 host-keyword, splashad, reject
 host-keyword, umeng, reject
 host-keyword, union-ad, reject
+host-keyword, -ad-sign.fqnovelpic.com, reject
 host-suffix, openxmarket.asia, reject
 host-suffix, adservice.google.com.au, reject
 host-suffix, sdk.beizi.biz, reject
@@ -1886,6 +1887,11 @@ host-suffix, app.adjust.world, reject
 host-suffix, fgdtln.xyz, reject
 host-suffix, qiniuyun10.xyz, reject
 host-suffix, ugdtsmfcqm.xyz, reject
+host-suffix, byteactivity.com, reject
+host-suffix, ads.toutiao.com, reject
+host-suffix, ma.zijieapi.com, reject
+host-suffix, mssdk-bu.bytedance.com, reject
+host-suffix, abtest3-misc.zijieapi.com, reject
 host-wildcard, *-ad-sign*, reject
 host-wildcard, *reading-ad*, reject
 host-wildcard, ads*normal*zijieapi.com, reject
