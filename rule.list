@@ -283,6 +283,7 @@ host, click.chinaliftoff.io, reject
 host, click.googleanalytics.com, reject
 host, click.oneplus.cn, reject
 host, click.stat.hao.360.cn, reject
+host, click.uve.weibo.com, reject
 host, click4.chinaliftoff.io, reject
 host, client-event-reporter.twitch.tv, reject
 host, clientlog.music.163.com, reject
@@ -367,6 +368,7 @@ host, events.reddit.com, reject
 host, events.redditmedia.com, reject
 host, eventv1.leidong.rayenergytech.com, reject
 host, exceptionlog.kugou.com, reject
+host, fastimage.uve.weibo.com, reject
 host, fclog.baidu.com, reject
 host, feed-image.baidu.com, reject
 host, file.daihuo.qq.com, reject
@@ -402,8 +404,6 @@ host, gs.eu.amplitude.com, reject
 host, gslb.hpplay.cn, reject
 host, gstats.cn, reject
 host, gvideo.qpic.cn, reject
-host, gw5.push.mcp.weibo.cn, reject
-host, gw6.push.mcp.weibo.cn, reject
 host, h5.hpplay.com.cn, reject
 host, hanlanad.com, reject
 host, hc-ssp.sm.cn, reject
@@ -417,8 +417,6 @@ host, houyi.logger.baofeng.com, reject
 host, hpplay.cdn.cibn.cc, reject
 host, hq-tracking.qq.com, reject
 host, http-intake.logs.datadoghq.com, reject
-host, httpdns.bcelive.com, reject
-host, httpdns.ocloud.oppomobile.com, reject
 host, hugelog.fcbox.com, reject
 host, huichuan-mc.sm.cn, reject
 host, huichuan.sm.cn, reject
@@ -467,7 +465,6 @@ host, ipv4.kkmh.com, reject
 host, iqiyim.adtrack.enlightent.cn, reject
 host, irc.qubiankeji.com, reject
 host, is-lq.snssdk.com, reject
-host, is.snssdk.com, reject
 host, isub.snssdk.com, reject
 host, iwstat.tudou.com, reject
 host, ixav-cse.avlyun.com, reject
@@ -489,7 +486,6 @@ host, ks-p2p.pull.yximgs.com, reject
 host, ks.ferlytc.com, reject
 host, ks.pull.yximgs.com, reject
 host, kv.stat.nearme.com.cn, reject
-host, kwpush.kuwo.cn, reject
 host, launch.apple.com, reject
 host, launcher.smart-tv.cn, reject
 host, launcherimg.smart-tv.cn, reject
@@ -714,7 +710,10 @@ host, pl.cp31.ott.cibntv.net, reject
 host, playlog.youku.com, reject
 host, pms.mb.qq.com, reject
 host, policy.video.ptqy.gitv.tv, reject
+host, preload-click.uve.weibo.com, reject
+host, preload-impression.uve.weibo.com, reject
 host, prom-sdkv2.jysper.net, reject
+host, promote.biz.weibo.cn, reject
 host, protected-api.branch.io, reject
 host, pubmatic.edgekey.net, reject
 host, pvlog.hd.baofeng.com, reject
@@ -785,11 +784,14 @@ host, sdk.hzsanjiaomao.com, reject
 host, sdk.hzzfcm.com, reject
 host, sdk.markmedia.com.cn, reject
 host, sdk.stat.foreign.nearme.com.cn, reject
+host, sdkaction.biz.weibo.com, reject
 host, sdkapi.cloooud.com, reject
 host, sdkauth.hpplay.cn, reject
+host, sdkclick.uve.weibo.com, reject
 host, sdkconf.avlyun.com, reject
 host, sdkconfig.play.aiseet.atianqi.com, reject
 host, sdkconfig.video.qq.com, reject
+host, sdkmonitor.biz.weibo.com, reject
 host, sdkoptedge.chinanetcenter.com, reject
 host, sdownload.stargame.com, reject
 host, securemetrics.apple.com, reject
@@ -1461,7 +1463,6 @@ host-suffix, bugly.qq.com, reject
 host-suffix, buy.toutiao.com, reject
 host-suffix, bv.lnk0.com, reject
 host-suffix, byteactivity.com, reject
-host-suffix, bytecdn.cn, reject
 host-suffix, bytegoofy.com, reject
 host-suffix, byteorge.com, reject
 host-suffix, bz-ipdx.baidu.com, reject
@@ -1746,7 +1747,6 @@ host-suffix, ib.snssdk.com, reject
 host-suffix, ic.snssdk.com, reject
 host-suffix, ichannel.isnssdk.com, reject
 host-suffix, idfa2.shuzilm.cn, reject
-host-suffix, idouyinvod.com, reject
 host-suffix, images.pagechoice.net, reject
 host-suffix, imapi-sg.isnssdk.com, reject
 host-suffix, imasdk.googleapis.com, reject
@@ -2053,7 +2053,6 @@ host-suffix, pub.funshion.com, reject
 host-suffix, pub.idqqimg.com, reject
 host-suffix, pubmatic.co.jp, reject
 host-suffix, pubmatic.com, reject
-host-suffix, push.yuedu.163.com, reject
 host-suffix, pv.sohu.com, reject
 host-suffix, px.effirst.com, reject
 host-suffix, px.ucweb.com, reject
@@ -2090,7 +2089,6 @@ host-suffix, rtb.julang.taobao.com, reject
 host-suffix, rtlog.byteoversea.com, reject
 host-suffix, rtlog.isnssdk.com, reject
 host-suffix, rubiconproject.com, reject
-host-suffix, rumble.com, reject
 host-suffix, s-adashx.ut.uc.cn, reject
 host-suffix, s.360.cn, reject
 host-suffix, s.bs.twlxxl.cn, reject
@@ -2370,7 +2368,6 @@ host-suffix, xpis-xcdn.youku.com, reject
 host-suffix, xxxjmp.com, reject
 host-suffix, yandexadexchange.net, reject
 host-suffix, yandexmetrica.com, reject
-host-suffix, ydpushserver.youdao.com, reject
 host-suffix, yeahmobi.com, reject
 host-suffix, yfanads.com, reject
 host-suffix, ykad-data.youku.com, reject
