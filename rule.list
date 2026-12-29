@@ -79,6 +79,7 @@ host, ads.pinterest.com, reject
 host, ads.raidrive.com, reject
 host, ads.servebom.com, reject
 host, ads.service.kugou.com, reject
+host, ads.uc.cn, reject
 host, ads.v3mh.com, reject
 host, ads.youtube.com, reject
 host, ads.zhinengxiyifang.cn, reject
@@ -93,10 +94,13 @@ host, adsfileretry.service.kugou.com, reject
 host, adsfs-sdkconfig.heytapimage.com, reject
 host, adsfs.heytapimage.com, reject
 host, adsfs.oppomobile.com, reject
+host, adslot.uc.cn, reject
 host, adsmart.konka.com, reject
 host, adsmartget.datads.cn, reject
 host, adsp.xunlei.com, reject
 host, adstat.izuiyou.com, reject
+host, adstore-1252524079.file.myqcloud.com, reject
+host, adstore-index-1252524079.file.myqcloud.com, reject
 host, adstudio-assets.scdn.co, reject
 host, adtago.s3.amazonaws.com, reject
 host, adtrack.quark.cn, reject
@@ -208,6 +212,7 @@ host, apilog-web.acfun.cn, reject
 host, apilog.app.acfun.cn, reject
 host, apistat.wasu.cn, reject
 host, apiyd.my91app.com, reject
+host, aplus.alibaba.com, reject
 host, apm-track.xiaohongshu.com, reject
 host, apmplus.volces.com, reject
 host, app-analysislog.sto.cn, reject
@@ -257,6 +262,7 @@ host, browser.events.data.msn.cn, reject
 host, browser.events.data.msn.com, reject
 host, browsercfg-drcn.cloud.dbankcloud.cn, reject
 host, bsrv.qq.com, reject
+host, btrace.video.qq.com, reject
 host, bugreportv2.qq.com, reject
 host, business-api.tiktok.com, reject
 host, c.bidtoolads.com, reject
@@ -403,6 +409,7 @@ host, gs.amplitude.com, reject
 host, gs.eu.amplitude.com, reject
 host, gslb.hpplay.cn, reject
 host, gstats.cn, reject
+host, guanggaoad.youku.com, reject
 host, gvideo.qpic.cn, reject
 host, h5.hpplay.com.cn, reject
 host, hanlanad.com, reject
@@ -765,6 +772,7 @@ host, rtlog.vidown.cn, reject
 host, rtmonitor.kugou.com, reject
 host, rtwebcollects.kugou.com, reject
 host, rum-http-intake.logs.datadoghq.com, reject
+host, s-adashx.ut.youku.com, reject
 host, s1.cdn-sg.advlion.com, reject
 host, s1.stat.lianmeng.360.cn, reject
 host, s8t.teads.tv, reject
@@ -817,6 +825,7 @@ host, slog.sina.com.cn, reject
 host, smad.ms.zhangyue.net, reject
 host, smetrics.samsung.com, reject
 host, smetrics.samsung.com.cn, reject
+host, sngapm.qq.com, reject
 host, sqm.df.telemetry.microsoft.com, reject
 host, sqm.telemetry.microsoft.com, reject
 host, sr-client-cfg.amplitude.com, reject
@@ -986,6 +995,7 @@ host, udcm.yahoo.com, reject
 host, uedas.qidian.com, reject
 host, ug-sinfonlinea.bytedance.com, reject
 host, uhabo.com, reject
+host, ulog-sdk.ksapisrv.com, reject
 host, ulog.imap.baidu.com, reject
 host, ulog.ksapisrv.com, reject
 host, ulogjs.ksapisrv.com, reject
@@ -1010,6 +1020,7 @@ host, v2-api-channel-launcher.hismarttv.com, reject
 host, v2.log.mgtv.com, reject
 host, v3-ad.video.yximgs.com, reject
 host, v6-adashx.ut.cainiao.com, reject
+host, v6-adashx.ut.youku.com, reject
 host, vd6.l.qq.com, reject
 host, vi.l.qq.com, reject
 host, video-ad.sm.cn, reject
@@ -1036,6 +1047,7 @@ host, watson.ppe.telemetry.microsoft.com, reject
 host, watson.telemetry.microsoft.com, reject
 host, wcp.taobao.com, reject
 host, weather-analytics-events.apple.com, reject
+host, web-trace.ksapisrv.com, reject
 host, webcollects.kugou.com, reject
 host, webproxy-advp.iad-apple.com, reject
 host, webstat.kuwo.cn, reject
@@ -2089,6 +2101,7 @@ host-suffix, rtb.julang.taobao.com, reject
 host-suffix, rtlog.byteoversea.com, reject
 host-suffix, rtlog.isnssdk.com, reject
 host-suffix, rubiconproject.com, reject
+host-suffix, rum.aliyuncs.com, reject
 host-suffix, s-adashx.ut.uc.cn, reject
 host-suffix, s.360.cn, reject
 host-suffix, s.bs.twlxxl.cn, reject
